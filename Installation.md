@@ -7,7 +7,7 @@
 ## 📦 Шаг 1: Скачайте архив с приложением
 
 1. Перейдите на страницу релизов:  
-   👉 [GitHub Releases — BeautifulWeather](https://github.com/yourname/BeautifulWeather/releases)
+   👉 [GitHub Releases — BeautifulWeather](https://github.com/EvgenyMolodykh/BeautifulWeather/releases)
 2. Найдите последнюю версию (например, `BeautifulWeather_v2.1.0.zip`)
 3. Нажмите на файл, чтобы начать загрузку
 
